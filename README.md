@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
@@ -34,3 +35,7 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+=======
+# Dito
+Dito es una app web open source de organización personal diseñada para adaptarse a ti. Sus funciones son totalmente personalizables y mejorables según tus necesidades. Es de uso libre para la comunidad y te permite conectar servicios de Google como Calendar, Drive y otros para centralizar tu flujo de trabajo y maximizar tu productividad.
+>>>>>>> 230c870f6a674d3bc275cb8bd6ce801a6c8e6b46
